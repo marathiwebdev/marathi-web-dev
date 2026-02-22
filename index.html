@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marathi Web Dev | Premium Website Collection</title>
+    <meta name="description"
+        content="A curated gallery of stunning web experiences and modern interfaces built with passion.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Marathi Web Dev</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" style="display: none;">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="tel:+919112693374" class="btn btn-primary nav-cta">Get in Touch</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere sphere-1"></div>
+            <div class="gradient-sphere sphere-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="badge">A Curated Digital Gallery</div>
+            <h1 class="hero-title">
+                Discover Premium <br>
+                <span class="gradient-text">Web Experiences</span>
+            </h1>
+            <p class="hero-subtitle">
+                Explore a meticulously curated collection of state-of-the-art web applications, immersive designs, and
+                innovative digital solutions.
+            </p>
+            <div class="hero-actions">
+                <a href="#collection" class="btn btn-large btn-primary">
+                    Explore Collection
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>The Showcase</h2>
+                <p>A selection of high-performance web applications and featured designs.</p>
+            </div>
+
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboards</button>
+                <button class="filter-btn" data-filter="landing">Landing Pages</button>
+            </div>
+
+            <div class="grid-container" id="portfolio-grid">
+                <!-- Project Card 1 -->
+                <article class="project-card" data-category="ecommerce">
+                    <div class="card-image-wrapper">
+                        <img src="assets/ecommerce.png" alt="E-Commerce Website Mockup" class="card-image">
+                        <div class="card-overlay">
+                            <a href="#" class="preview-btn">View Live</a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">E-Commerce</span>
+                            <span class="tag">Dark Mode</span>
+                        </div>
+                        <h3 class="card-title">Aura Threads</h3>
+                        <p class="card-description">A sleek, premium clothing storefront with advanced filtering, cart
+                            management, and seamless checkout experience.</p>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card" data-category="dashboard">
+                    <div class="card-image-wrapper">
+                        <img src="assets/dashboard.png" alt="AI Dashboard Mockup" class="card-image">
+                        <div class="card-overlay">
+                            <a href="#" class="preview-btn">View Live</a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">SaaS Dashboard</span>
+                            <span class="tag">Data Viz</span>
+                        </div>
+                        <h3 class="card-title">Nexus AI Analytics</h3>
+                        <p class="card-description">Futuristic artificial intelligence dashboard with real-time data
+                            visualization and predictive insights.</p>
+                    </div>
+                </article>
+
+                <!-- Project Card 3 -->
+                <article class="project-card" data-category="landing">
+                    <div class="card-image-wrapper">
+                        <img src="assets/travel.png" alt="Travel Booking Website Mockup" class="card-image">
+                        <div class="card-overlay">
+                            <a href="#" class="preview-btn">View Live</a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Landing Page</span>
+                            <span class="tag">Web App</span>
+                        </div>
+                        <h3 class="card-title">Wanderlust Booking</h3>
+                        <p class="card-description">Vibrant travel destination platform for discovering and booking
+                            tropical getaways with an immersive interface.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee / Tech Stack -->
+    <section class="marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>React</span><span class="dot">•</span>
+                <span>Next.js</span><span class="dot">•</span>
+                <span>Vue</span><span class="dot">•</span>
+                <span>Tailwind CSS</span><span class="dot">•</span>
+                <span>TypeScript</span><span class="dot">•</span>
+                <span>WebGL</span><span class="dot">•</span>
+                <span>Three.js</span><span class="dot">•</span>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-content" aria-hidden="true">
+                <span>React</span><span class="dot">•</span>
+                <span>Next.js</span><span class="dot">•</span>
+                <span>Vue</span><span class="dot">•</span>
+                <span>Tailwind CSS</span><span class="dot">•</span>
+                <span>TypeScript</span><span class="dot">•</span>
+                <span>WebGL</span><span class="dot">•</span>
+                <span>Three.js</span><span class="dot">•</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">Marathi Web Dev</span>
+                    </a>
+                    <p>Curating the future of the web, one pixel at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Contact Us</h4>
+                        <p style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                            📞 <a href="tel:+919112693374" target="_blank"
+                                style="color: var(--text-primary); font-weight: 600; text-decoration: none;">+91
+                                9112693374</a>
+                        </p>
+                        <p style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                            📸 <a href="https://instagram.com/marathi_webdev" target="_blank"
+                                style="color: var(--text-primary); font-weight: 600; text-decoration: none;">@marathi_webdev</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Marathi Web Dev. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
